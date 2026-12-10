@@ -1,0 +1,33 @@
+name: Automated Brute Force Response
+description: Playbook to automatically block IPs that trigger an SSH brute force alert.
+trigger:
+  rule_id: 100001
+  severity: high
+steps:
+  - name: Extract Source IP
+    action: parse_alert
+    output: src_ip
+    
+  - name: Check IP Reputation
+    action: virustotal_lookup
+    input: "{{ src_ip }}"
+    continue_on_fail: true
+    
+  - name: Block IP at Firewall
+    action: firewall_block
+    input: "{{ src_ip }}"
+    description: "Drop all traffic from the malicious IP"
+    
+  - name: Notify SOC Team
+    action: slack_notify
+    input: "Brute force blocked from {{ src_ip }}. Rule 100001 triggered."
+    
+  - name: Create Incident Ticket
+    action: jira_create
+    input:
+      summary: "Brute Force Incident - {{ src_ip }}"
+      priority: high
+      
+  - name: Log to Incident Register
+    action: append_yaml
+    input: "incidents/{{ date }}.yaml"

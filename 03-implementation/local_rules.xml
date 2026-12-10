@@ -1,0 +1,40 @@
+<group name="lab3,custom_rules,">
+  
+  <!-- Rule 1: SSH Brute Force -->
+  <!-- MITRE ATT&CK: T1110 (Brute Force) -->
+  <!-- Fires if 6 failed logins occur from the same IP within 120 seconds -->
+  <rule id="100001" level="10" frequency="6" timeframe="120">
+    <if_matched_sid>5710</if_matched_sid>
+    <same_source_ip />
+    <description>SSH Brute Force Attack Detected</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>authentication_failures,</group>
+  </rule>
+
+  <!-- Rule 2: Impossible Travel -->
+  <!-- MITRE ATT&CK: T1078 (Valid Accounts) -->
+  <!-- Fires if a login occurs from a different country within an impossible timeframe -->
+  <rule id="100002" level="12">
+    <decoded_as>json</decoded_as>
+    <field name="event_type">impossible_travel</field>
+    <description>Impossible Travel Detected: Rapid login from distant locations</description>
+    <mitre>
+      <id>T1078</id>
+    </mitre>
+  </rule>
+
+  <!-- Rule 3: Malware Hash Match -->
+  <!-- MITRE ATT&CK: T1204 (User Execution) -->
+  <!-- Fires if a known malicious file hash is downloaded or executed -->
+  <rule id="100003" level="14">
+    <decoded_as>json</decoded_as>
+    <field name="file_hash">known_malicious</field>
+    <description>Known Malicious File Hash Detected</description>
+    <mitre>
+      <id>T1204</id>
+    </mitre>
+  </rule>
+
+</group>
