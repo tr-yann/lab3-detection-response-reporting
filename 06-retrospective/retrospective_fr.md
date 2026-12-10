@@ -1,0 +1,19 @@
+[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 3
+
+## Ce qui a bien fonctionné
+- **Mapping de la Convergence Réglementaire :** La matrice de classification a rendu très claires les exigences qui se chevauchent de NIS2, DORA et du RGPD. C'est le document le plus précieux pour un responsable SOC confronté à un incident réel.
+- **Modèles Pratiques :** Les modèles de rapport ANSSI, ACPR et CNIL sont prêts à l'emploi. Ils comblent le fossé entre la détection technique et la déclaration légale.
+- **Automatisation :** Le playbook SOAR démontre comment réduire le Temps Moyen de Réponse (MTTR) en bloquant automatiquement les menaces avant même qu'un analyste humain n'ouvre l'alerte.
+
+## Ce que je ferais différemment
+- **Tester le Flux :** J'organiserais un exercice sur table. Je présenterais un incident simulé à l'équipe et mesurerais le temps qu'il faut pour le classer à l'aide de la matrice et remplir les trois rapports.
+- **Sources de Logs :** La configuration actuelle utilise les logs Linux standard. Dans un environnement financier de production, j'intégrerais également les logs AWS CloudTrail et Microsoft Entra ID pour une couverture plus large.
+
+## Risques Résiduels
+- Les règles de détection dans ce lab sont basiques. Un environnement de production nécessite une chasse aux menaces continue et un réglage fin pour réduire le taux de faux positifs.
+- Les modèles de déclaration sont rédigés mais n'ont pas été examinés par un conseiller juridique ou le DPO. Dans un scénario réel, le service juridique doit valider toutes les communications externes.
+
+## Prochaines Étapes
+- Aller au-delà des labs individuels et consolider le portfolio. Rédiger un article résumant comment les trois labs (Risque, Architecture Cloud et SecOps) se combinent pour former une stratégie de cybersécurité complète.

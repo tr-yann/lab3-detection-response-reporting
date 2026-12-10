@@ -1,0 +1,19 @@
+[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+
+# Retrospective: Lab 3
+
+## What Worked Well
+- **Regulatory Convergence Mapping:** The classification matrix made the overlapping requirements of NIS2, DORA, and GDPR very clear. It is the most valuable document for a SOC manager facing a real incident.
+- **Practical Templates:** The ANSSI, ACPR, and CNIL report templates are ready to use. They bridge the gap between technical detection and legal reporting.
+- **Automation:** The SOAR playbook demonstrates how to reduce the Mean Time to Respond (MTTR) by automatically blocking threats before a human analyst even opens the alert.
+
+## What I Would Do Differently
+- **Testing the Flow:** I would run a tabletop exercise. I would present a simulated incident to the team and measure how long it takes them to classify it using the matrix and fill out the three reports.
+- **Log Sources:** The current setup uses standard Linux logs. In a production financial environment, I would also integrate AWS CloudTrail and Microsoft Entra ID logs for broader coverage.
+
+## Residual Risks
+- The detection rules in this lab are basic. A production environment requires continuous threat hunting and tuning to reduce the false positive rate.
+- The reporting templates are drafted but have not been reviewed by legal counsel or the DPO. In a real scenario, legal must sign off on all external communications.
+
+## Next Steps
+- Move beyond individual labs and consolidate the portfolio. Write an article summarizing how the three labs (Risk, Cloud Architecture, and SecOps) combine to form a complete cybersecurity strategy.
