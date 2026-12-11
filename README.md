@@ -1,4 +1,4 @@
-# Lab 3: Detection, Response and Three-Regulatory Incident Reporting
+﻿# Lab 3: Detection, Response and Three-Regulatory Incident Reporting
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 

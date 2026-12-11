@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](dora-report_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](dora-report_fr.md) | 🇬🇧 English Version
 
 # DORA Major Incident Report (ACPR)
 

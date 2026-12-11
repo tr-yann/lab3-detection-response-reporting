@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](incident-classification-matrix_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](incident-classification-matrix_fr.md) | 🇬🇧 English Version
 
 # Incident Classification Matrix
 

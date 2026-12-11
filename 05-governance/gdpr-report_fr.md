@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](gdpr-report_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](gdpr-report_en.md) | 🇫🇷 Version Française
 
 # Modèle de Notification de Violation RGPD (CNIL)
 

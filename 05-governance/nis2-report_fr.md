@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](nis2-report_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](nis2-report_en.md) | 🇫🇷 Version Française
 
 # Modèle d'Alerte Précoce NIS2 (ANSSI)
 

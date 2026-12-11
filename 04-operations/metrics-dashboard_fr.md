@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](metrics-dashboard_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](metrics-dashboard_en.md) | 🇫🇷 Version Française
 
 # Tableau de Bord des Métriques
 

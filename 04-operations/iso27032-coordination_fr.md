@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](iso27032-coordination_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](iso27032-coordination_en.md) | 🇫🇷 Version Française
 
 # Runbook de Coordination ISO 27032
 

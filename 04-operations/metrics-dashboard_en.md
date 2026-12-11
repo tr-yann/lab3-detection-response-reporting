@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](metrics-dashboard_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](metrics-dashboard_fr.md) | 🇬🇧 English Version
 
 # Metrics Dashboard
 
