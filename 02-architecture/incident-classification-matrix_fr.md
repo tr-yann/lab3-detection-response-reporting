@@ -27,3 +27,4 @@ Lorsqu'un incident se produit, le SOC doit l'évaluer selon trois prismes régle
 3. Évaluer l'impact opérationnel. Si significatif au sens de NIS2, le compte à rebours de 24 heures commence. Notifier l'ANSSI.
 4. Évaluer l'impact financier. Si majeur au sens de DORA, déclarer à l'ACPR.
 5. Un seul incident peut déclencher les trois. Déposer des rapports distincts pour chaque autorité.
+

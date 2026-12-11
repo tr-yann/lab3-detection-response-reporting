@@ -19,3 +19,4 @@ Une entité financière réglementée doit construire une capacité de Centre Op
 ## Périmètre
 - Inclus : Ingestion de logs depuis des terminaux Linux, détection de force brute et de voyage impossible, blocage automatisé et workflows de déclaration réglementaire.
 - Exclus : Déploiement d'agents EDR à grande échelle, threat hunting et opérations SOC managées 24/7.
+

@@ -20,3 +20,4 @@ Pour prouver l'efficacité du SOC, nous devons mesurer les performances. Nous su
 - **Alerte précoce NIS2 24h** : Suivi comme respecté ou manqué.
 - **Notification NIS2 72h** : Suivi comme respecté ou manqué.
 - **Notification de violation RGPD 72h** : Suivi comme respecté ou manqué.
+

@@ -19,3 +19,4 @@ A regulated financial entity needs to build a Security Operations Center (SOC) c
 ## Scope
 - In scope: Log ingestion from Linux endpoints, detection of brute force and impossible travel, automated blocking, and regulatory reporting workflows.
 - Out of scope: Endpoint detection and response (EDR) agent deployment at scale, threat hunting, and 24/7 managed SOC operations.
+

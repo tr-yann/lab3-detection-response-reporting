@@ -17,3 +17,4 @@
 
 ## Prochaines Étapes
 - Aller au-delà des labs individuels et consolider le portfolio. Rédiger un article résumant comment les trois labs (Risque, Architecture Cloud et SecOps) se combinent pour former une stratégie de cybersécurité complète.
+

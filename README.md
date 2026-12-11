@@ -15,7 +15,7 @@ A regulated financial entity needs a detection and response capability that sati
 ## Repository Structure
 - `01-context/`: Business problem and scope.
 - `02-architecture/`: Incident classification matrix and regulatory mapping.
-- `03-implementation/`: Docker compose, Wazuh rules, and response playbooks.
+- `03-put in placeation/`: Docker compose, Wazuh rules, and response playbooks.
 - `04-operations/`: MTTR metrics, dashboards, and ISO 27032 coordination.
 - `05-governance/`: NIS2, DORA, and GDPR reporting templates.
 
@@ -41,8 +41,9 @@ Une entité financière réglementée a besoin d'une capacité de détection et 
 ## Structure du Répertoire
 - `01-context/` : Problème métier et périmètre.
 - `02-architecture/` : Matrice de classification des incidents et mapping réglementaire.
-- `03-implementation/` : Docker compose, règles Wazuh et playbooks de réponse.
+- `03-put in placeation/` : Docker compose, règles Wazuh et playbooks de réponse.
 - `04-operations/` : Métriques MTTR, tableaux de bord et coordination ISO 27032.
 - `05-governance/` : Modèles de déclaration NIS2, DORA et RGPD.
 
 </details>
+

@@ -27,3 +27,4 @@
 
 ## 5. Implication de Tiers
 - **Fournisseur TIC Impliqué :** (Oui ou Non. Si oui, préciser le fournisseur et le lien vers le registre DORA)
+

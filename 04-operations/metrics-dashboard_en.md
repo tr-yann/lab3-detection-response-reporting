@@ -20,3 +20,4 @@ To prove the SOC is effective, we must measure performance. We track four key me
 - **NIS2 24h Early Warning**: Tracked as met or missed.
 - **NIS2 72h Notification**: Tracked as met or missed.
 - **GDPR 72h Breach Notification**: Tracked as met or missed.
+
