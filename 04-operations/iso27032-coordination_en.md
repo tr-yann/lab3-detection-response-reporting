@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](iso27032-coordination_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](iso27032-coordination_fr.md) | English Version
 
 # ISO 27032 Coordination Runbook
 
@@ -25,4 +25,5 @@ ISO 27032 provides guidance on cybersecurity coordination across organizations. 
 - Share indicators of compromise (IOCs) with sector peers via a trusted channel such as a sector ISAC.
 - Anonymize victim details unless explicit consent is given.
 - Document all external communications in the incident file to maintain an audit trail.
+
 

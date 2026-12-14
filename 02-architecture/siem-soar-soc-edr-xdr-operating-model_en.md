@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](siem-soar-soc-edr-xdr-operating-model_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](siem-soar-soc-edr-xdr-operating-model_fr.md) | English Version
 
 # SIEM, SOAR, SOC, EDR and XDR Operating Model
 
@@ -52,3 +52,4 @@
 
 ## 8. Key metrics
 - MTTD, MTTR, alert backlog, false positive rate, automation rate, detection coverage by ATT&CK technique.
+

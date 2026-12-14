@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](forensic-readiness-sop_en.md) | 🇫🇷 Version Française
+﻿[Read in English](forensic-readiness-sop_en.md) | Version Française
 
 # SOP de Préparation Forensique (DFIR)
 
@@ -22,3 +22,4 @@ Si une machine est compromise, ne débranchez pas la prise. Cela détruit la RAM
 2. Utilisez un outil comme `winpmem` ou `LiME` pour extraire la RAM vers une clé USB sécurisée.
 3. Créez une image forensique du disque en utilisant `FTK Imager` ou `dd`.
 4. Documentez la Chaîne de Traçabilité (Qui l'a touché, quand, où et pourquoi).
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](dora-report_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](dora-report_fr.md) | English Version
 
 # DORA Major Incident Report (ACPR)
 
@@ -27,4 +27,5 @@
 
 ## 5. Third-Party Involvement
 - **ICT Provider Involved:** (Yes or No. If yes, specify provider and link to DORA register)
+
 

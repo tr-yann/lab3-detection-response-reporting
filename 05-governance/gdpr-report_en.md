@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](gdpr-report_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](gdpr-report_fr.md) | English Version
 
 # GDPR Breach Notification Template (CNIL)
 
@@ -26,4 +26,5 @@
 
 ## 5. Notification to Data Subjects
 - **Required:** (Yes or No. If yes, describe the communication plan)
+
 

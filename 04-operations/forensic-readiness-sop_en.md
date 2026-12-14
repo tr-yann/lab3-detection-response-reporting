@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](forensic-readiness-sop_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](forensic-readiness-sop_fr.md) | English Version
 
 # Digital Forensics Readiness SOP
 
@@ -22,3 +22,4 @@ If a machine is compromised, do not pull the plug. This destroys the RAM. Instea
 2. Use a tool like `winpmem` or `LiME` to dump the RAM to a secure USB.
 3. Create a forensic image of the disk using `FTK Imager` or `dd`.
 4. Document the Chain of Custody (Who touched it, when, where, and why).
+

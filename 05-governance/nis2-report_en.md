@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](nis2-report_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](nis2-report_fr.md) | English Version
 
 # NIS2 Early Warning Template (ANSSI)
 
@@ -25,4 +25,5 @@
 - **Incident Handler Name:** 
 - **Phone:** 
 - **Email:** 
+
 

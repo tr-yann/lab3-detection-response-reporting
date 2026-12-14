@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](nis2-dora-gdpr-reporting-matrix_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](nis2-dora-gdpr-reporting-matrix_fr.md) | English Version
 
 # NIS2, DORA and GDPR Incident Reporting Matrix
 
@@ -22,3 +22,4 @@ The same incident can trigger separate obligations. Do not treat the three regim
 - Incident register with timestamps and classification rationale.
 - Submitted reports and acknowledgements.
 - Decision log and communication trail.
+

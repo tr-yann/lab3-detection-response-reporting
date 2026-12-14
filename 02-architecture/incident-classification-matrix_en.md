@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](incident-classification-matrix_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](incident-classification-matrix_fr.md) | English Version
 
 # Incident Classification Matrix
 
@@ -27,4 +27,5 @@ When an incident occurs, the SOC must evaluate it against three distinct regulat
 3. Assess operational impact. If significant under NIS2, the 24 hour clock starts. Notify ANSSI.
 4. Assess financial impact. If major under DORA, report to ACPR.
 5. A single incident can trigger all three. File separate reports for each authority.
+
 

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](detection-engineering-lifecycle_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](detection-engineering-lifecycle_fr.md) | English Version
 
 # Detection Engineering Lifecycle
 
@@ -27,3 +27,4 @@
 - False positive rate.
 - Mean time to detect.
 - Rule age and review status.
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](nis2-dora-gdpr-reporting-matrix_en.md) | 🇫🇷 Version Française
+﻿[Read in English](nis2-dora-gdpr-reporting-matrix_en.md) | Version Française
 
 # Matrice de Déclaration d'Incident NIS2, DORA et RGPD
 
@@ -22,3 +22,4 @@ Le même incident peut déclencher des obligations distinctes. Ne traitez pas le
 - Registre d'incidents horodaté avec justification de classification.
 - Rapports déposés et accusés de réception.
 - Journal de décision et traçabilité des communications.
+

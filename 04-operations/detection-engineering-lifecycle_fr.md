@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](detection-engineering-lifecycle_en.md) | 🇫🇷 Version Française
+﻿[Read in English](detection-engineering-lifecycle_en.md) | Version Française
 
 # Cycle de Vie de l'Ingénierie de Détection
 
@@ -27,3 +27,4 @@
 - Taux de faux positifs.
 - Temps moyen de détection.
 - Âge des règles et statut de revue.
+

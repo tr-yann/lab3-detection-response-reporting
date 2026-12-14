@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](gdpr-report_en.md) | 🇫🇷 Version Française
+﻿[Read in English](gdpr-report_en.md) | Version Française
 
 # Modèle de Notification de Violation RGPD (CNIL)
 
@@ -26,4 +26,5 @@
 
 ## 5. Notification aux Personnes Concernées
 - **Requis :** (Oui ou Non. Si oui, décrire le plan de communication)
+
 

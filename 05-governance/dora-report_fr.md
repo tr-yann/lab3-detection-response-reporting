@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](dora-report_en.md) | 🇫🇷 Version Française
+﻿[Read in English](dora-report_en.md) | Version Française
 
 # Rapport d'Incident Majeur DORA (ACPR)
 
@@ -27,4 +27,5 @@
 
 ## 5. Implication de Tiers
 - **Fournisseur TIC Impliqué :** (Oui ou Non. Si oui, préciser le fournisseur et le lien vers le registre DORA)
+
 
