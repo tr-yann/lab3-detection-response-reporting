@@ -17,7 +17,7 @@ From the repository root:
 cd 03-implementation
 cp .env.example .env
 chmod 600 .env
-./setup_wazuh.sh
+bash setup_wazuh.sh
 ```
 
 The setup script downloads the Wazuh 5.0.0 certificate utility from the official Wazuh package repository, creates certificates for the local Compose hostnames, and generates unique passwords for the Indexer, Manager and Dashboard using Wazuh's password policy.
