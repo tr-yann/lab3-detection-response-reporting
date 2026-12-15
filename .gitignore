@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Wazuh local secrets, generated certificates and rendered credentials
+03-implementation/.env
+03-implementation/config/wazuh_indexer_ssl_certs/
+03-implementation/config/generated/
