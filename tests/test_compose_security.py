@@ -28,7 +28,7 @@ def test_wazuh_environment_template_contains_only_version_configuration():
     content = (IMPLEMENTATION / ".env.example").read_text(encoding="utf-8")
     assert "WAZUH_VERSION=5.0.0" in content
     assert "WAZUH_IMAGE_VERSION=5.0.0" in content
-    assert "INDEXER_HEAP_SIZE=1g" in content
+    assert "INDEXER_HEAP_SIZE=2g" in content
     assert "PASSWORD=" not in content
 
 
