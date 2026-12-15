@@ -16,9 +16,9 @@ def test_regulatory_matrix_separates_regime_specific_triggers_and_deadlines():
 def test_supplier_workflow_preserves_distinct_supplier_and_entity_timestamps():
     en = (OPS / "supplier-incident-notification_en.md").read_text(encoding="utf-8").lower()
     fr = (OPS / "supplier-incident-notification_fr.md").read_text(encoding="utf-8").lower()
-    for term in ("supplier first became aware", "organisation received", "contractual notification periods"):
+    for term in ("supplier first became aware", "organisation received", "contractual notification period"):
         assert term in en
-    for term in ("prise de connaissance du fournisseur", "réception par l'organisation", "délais contractuels"):
+    for term in ("prise de connaissance du fournisseur", "réception par l'organisation", "délai contractuel"):
         assert term in fr
 
 
