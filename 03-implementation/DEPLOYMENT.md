@@ -1,73 +1,65 @@
-# Wazuh 4.7.0 local deployment
+# Wazuh 5.0.0 local deployment
 
-This is a local training stack, not a production reference architecture. It binds service ports to loopback. Do not expose it directly to the Internet.
+This lab uses the official Wazuh Docker 5.0.0 single-node deployment. It is a local training environment, not a production reference architecture. All published service ports are bound to loopback.
 
 ## Host requirements
 
 - Docker Engine and Docker Compose v2.
-- At least 4 CPU cores, 8 GB RAM and 50 GB free disk for a practical single-node lab.
-- On Linux, set `vm.max_map_count=262144` for the indexer host.
-- Keep the Docker host patched and restrict access to the project directory.
+- Linux host with at least 4 CPU cores, 8 GB RAM and 50 GB free disk for a practical single-node lab.
+- Set `vm.max_map_count=262144` on the Linux Docker host.
+- Keep the Docker host patched and restrict access to this project directory.
 
-## 1. Prepare secrets
+## 1. Prepare certificates and credentials
 
-From this directory:
+From the repository root:
 
 ```bash
+cd 03-implementation
 cp .env.example .env
 chmod 600 .env
+./setup_wazuh.sh
 ```
 
-Replace every placeholder with a unique random secret. The API password must be 8-64 characters and include uppercase and lowercase letters, a digit and one of `. * + ? -`. Do not commit `.env`.
+The setup script downloads the Wazuh 5.0.0 certificate utility from the official Wazuh package repository, creates certificates for the local Compose hostnames, and generates unique passwords for the Indexer, Manager and Dashboard using Wazuh's password policy.
 
-The indexer `admin` and `kibanaserver` passwords must also be reflected as password hashes in `config/wazuh_indexer/internal_users.yml`. The checked-in hashes are upstream demonstration hashes and must not be used as credentials.
+The generated credentials are stored in `config/credentials/`; certificates are stored under `config/`. These are local secrets and are excluded from Git. Keep the credential files securely: they are needed to recover the generated passwords. Do not commit them or publish them in CI logs.
 
-## 2. Generate TLS certificates
+The default certificate configuration uses `127.0.0.1` and the Compose DNS name `wazuh.manager`. It is designed for local agents and local API access only. If agents must connect from another host, update `config.yml` with the Docker host's reachable address and DNS name before running the setup script, then regenerate certificates.
+
+## 2. Start the stack
 
 ```bash
-docker compose -f generate-indexer-certs.yml run --rm generator
+docker compose --env-file .env pull
+docker compose --env-file .env up -d
+docker compose --env-file .env ps
 ```
 
-The generated certificates are local secrets. Do not commit `config/wazuh_indexer_ssl_certs/`.
+Allow the Indexer and Manager health checks to become healthy before using the Dashboard. First startup may take several minutes while services initialize.
 
-## 3. Set indexer password hashes before starting the stack
+## 3. Access the Dashboard
 
-Generate a bcrypt hash separately for the `admin` and `kibanaserver` passwords using the pinned Wazuh 4.7.0 image:
+Open `https://127.0.0.1:8443`. The administrator username is `admin`; retrieve the generated password locally:
 
 ```bash
-docker run --rm -it wazuh/wazuh-indexer:4.7.0 bash /usr/share/wazuh-indexer/plugins/opensearch-security/tools/hash.sh
+grep '^WAZUH_INDEXER_ADMIN_PASSWORD=' config/credentials/indexer.env | cut -d= -f2-
 ```
 
-Replace the corresponding `hash` values in `config/wazuh_indexer/internal_users.yml` with the generated hashes. Do not paste plaintext passwords into that file.
+The Dashboard uses a locally generated certificate. Your browser may warn that the certificate is not publicly trusted; verify the certificate fingerprint and use this only on the local lab host.
 
-Start only the indexer:
+## 4. Validate the deployment
+
+- Confirm the Indexer, Manager and Dashboard containers remain healthy.
+- Confirm the Dashboard is reachable on loopback only.
+- Enrol a local test agent and verify its connection.
+- Generate a test event, confirm it is indexed, and verify that the mounted local rule produces the expected alert.
+- Retain the alert ID, timestamp, rule ID and relevant container health output as evidence.
+
+A successful `docker compose config` check validates YAML and variable interpolation only. It does not prove that certificates, credentials, the Indexer security database or services are operational. The deployment has not been represented as runtime-verified until these checks are executed on a Docker host.
+
+## 5. Stop and clean up
 
 ```bash
-docker compose up -d wazuh.indexer
+docker compose --env-file .env down
 ```
 
-After the indexer is healthy, apply the mounted security configuration:
-
-```bash
-docker compose exec wazuh.indexer bash -lc 'export JAVA_HOME=/usr/share/wazuh-indexer/jdk; bash /usr/share/wazuh-indexer/plugins/opensearch-security/tools/securityadmin.sh -cd /usr/share/wazuh-indexer/opensearch-security/ -nhnv -cacert /usr/share/wazuh-indexer/certs/root-ca.pem -cert /usr/share/wazuh-indexer/certs/admin.pem -key /usr/share/wazuh-indexer/certs/admin-key.pem -p 9200 -icl'
-```
-
-## 4. Render dashboard API credentials and start services
-
-```bash
-python render_dashboard_config.py
-docker compose up -d
-docker compose ps
-```
-
-The dashboard configuration is generated under `config/generated/` and excluded from Git. The Wazuh API password in `.env` and the generated dashboard configuration must match.
-
-## 5. Verify the stack
-
-- Confirm the indexer health check passes.
-- Confirm all three services remain running.
-- Access the dashboard through `https://127.0.0.1` and authenticate with the `admin` password configured above.
-- Confirm the Wazuh API is reachable from the Compose network.
-- Validate a test event against the local rules and retain the alert ID and timestamp as evidence.
-
-A successful `docker compose config` check validates YAML and variable interpolation only. It does not prove that certificates, credentials, the indexer security database or services are operational. The deployment has not been represented as runtime-verified until these checks are executed on a Docker host.
+This stops containers but preserves named volumes and local credentials. Do not add `-v` unless you intentionally want to destroy the lab's stored data and indexes. Securely archive or remove generated credentials and certificates when the lab is decommissioned.
