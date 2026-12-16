@@ -6,7 +6,7 @@ For each use case document: ATT&CK technique where appropriate; telemetry source
 Exercise a compromised executive mailbox and a fraudulent supplier bank-detail change. Verify session/token revocation, independent payment verification, evidence retention and notification decisions. Do not equate an alert or IOC match with confirmed compromise.
 
 ## Français
-Étendre la couverture de détection à l'hameçonnage et à la fraude au président assistés par IA, aux abus de consentement OAuth, au vol de sessions ou jetons, aux règles de transfert de messagerie, à l'énumération d'API, au scan web automatisé, aux exports massifs et aux préparatifs de rançongiciel.
+Étendre la couverture de détection à l'hameçonnage et à la fraude au président, aux abus de consentement OAuth, au vol de sessions ou jetons, aux règles de transfert de messagerie, à l'énumération d'API, au scan web automatisé, aux exports massifs et aux préparatifs de rançongiciel.
 
 Pour chaque cas d'usage, documenter la technique ATT&CK pertinente, les sources de télémétrie, la logique analytique, la justification de sévérité, les faux positifs, le triage, l'autorité de confinement, la conservation des preuves et le test de validation. Corréler identité, poste, messagerie, cloud, réseau et transactions métier.
 
