@@ -1,23 +1,24 @@
-﻿[Lire en Français](context_fr.md) | English Version
+[Lire en Français](context_fr.md) | English Version
 
-# Context: Detection, Response and Three-Regulatory Reporting
+# Context: Detection, Response and Regulatory Reporting
 
 ## Business Problem
-A regulated financial entity needs to build a Security Operations Center (SOC) capability. The primary challenge is not just detecting attacks, but navigating the overlapping incident reporting requirements of three distinct European regulations. A single ransomware attack might require an early warning to the national cybersecurity agency, a detailed report to the financial regulator, and a breach notification to the data protection authority.
+A regulated financial entity needs to build a Security Operations Centre (SOC) capability. The challenge is to detect and respond to incidents while applying the correct, separate reporting tests under DORA and the GDPR. NIS2 must also be considered where it applies, but DORA is the sector-specific legal act for overlapping ICT risk-management and incident-reporting requirements for financial entities in its scope. The same DORA-covered reporting duty must not be duplicated as a NIS2 report without a separate legal basis.
 
 ## Regulatory Constraints
-- **NIS2 Article 23**: Requires an early warning within 24 hours of becoming aware of a significant incident.
-- **DORA Article 17 to 19**: Requires classification of ICT related incidents and reporting to competent financial authorities.
-- **GDPR Article 33 and 34**: Requires notification of a personal data breach to the supervisory authority within 72 hours.
+- **DORA (Regulation (EU) 2022/2554), Articles 17–19:** ICT-related incident management, classification and reporting of major ICT-related incidents to the relevant competent authority.
+- **Commission Delegated Regulation (EU) 2025/301, Article 5:** Initial notification as early as possible, within four hours after classification as major and no later than 24 hours after the entity becomes aware; intermediate report within 72 hours after the initial notification; final report no later than one month after the intermediate report or latest update.
+- **NIS2 (Directive (EU) 2022/2555), Article 23:** The 24-hour early warning, 72-hour incident notification and one-month final report apply where NIS2 incident-reporting obligations are applicable. For financial entities covered by DORA, DORA replaces the overlapping NIS2 risk-management and incident-reporting requirements.
+- **GDPR Articles 33–34:** Notify the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of a personal data breach where the breach is likely to result in a risk to individuals. Communicate to affected individuals without undue delay where the breach is likely to result in a high risk.
 
 ## Success Criteria
-1. **Detection**: A functional local SIEM environment that ingests logs and triggers alerts based on MITRE ATT&CK techniques.
-2. **Automation**: Automated response playbooks that contain the threat without human intervention for common attacks.
-3. **Classification**: A clear matrix that helps the SOC team decide which regulators must be notified and when.
-4. **Reporting**: Ready to use templates that satisfy the specific legal requirements of ANSSI, ACPR, and CNIL.
+1. **Detection:** A functional local SIEM environment ingests logs and triggers alerts mapped to MITRE ATT&CK techniques.
+2. **Automation:** Response playbooks support containment, with human approval for destructive or business-impacting actions.
+3. **Classification:** A decision matrix keeps DORA, any applicable NIS2 duties and GDPR breach assessment separate.
+4. **Reporting:** Templates identify the correct competent authority and reporting clock for the entity's actual regulatory status; authority names and submission channels must be confirmed before operational use.
 
 ## Scope
-- In scope: Log ingestion from Linux endpoints, detection of brute force and impossible travel, automated blocking, and regulatory reporting workflows.
-- Out of scope: Endpoint detection and response (EDR) agent deployment at scale, threat hunting, and 24/7 managed SOC operations.
+- In scope: Linux endpoint log ingestion, brute-force and impossible-travel detection use cases, controlled response actions, and reporting workflows.
+- Out of scope: EDR agent deployment at scale, threat hunting and 24/7 managed SOC operations.
 
-
+This is a training and portfolio environment, not a legal determination or an operational reporting service.
