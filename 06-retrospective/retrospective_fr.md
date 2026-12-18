@@ -18,4 +18,6 @@
 ## Prochaines Étapes
 - Aller au-delà des labs individuels et consolider le portfolio. Rédiger un article résumant comment les trois labs (Risque, Architecture Cloud et SecOps) se combinent pour former une stratégie de cybersécurité complète.
 
+## Note sur les preuves et l'interprétation
 
+Les modèles de rapport constituent des bases structurées, et non des déclarations réglementaires prêtes à transmettre. Leur utilisation exige une revue juridique propre à l'entité, la confirmation de l'autorité compétente et des preuves. Le YAML SOAR est une spécification de workflow de référence ; il ne bloque pas automatiquement les menaces dans le lab déployé. Ne revendiquer aucune réduction du MTTR sans référence mesurée et exercice reproductible.
