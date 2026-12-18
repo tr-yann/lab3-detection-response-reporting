@@ -18,4 +18,6 @@
 ## Next Steps
 - Move beyond individual labs and consolidate the portfolio. Write an article summarizing how the three labs (Risk, Cloud Architecture, and SecOps) combine to form a complete cybersecurity strategy.
 
+## Evidence and interpretation note
 
+The report templates are structured starting points, not ready-to-submit regulatory filings. They require entity-specific legal review, competent-authority confirmation and evidence before use. The SOAR YAML is a reference workflow specification; it does not automatically block threats in the deployed lab. Do not claim an MTTR reduction without a measured baseline and repeatable exercise.
