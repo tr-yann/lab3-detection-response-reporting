@@ -5,7 +5,7 @@
 ## What Worked Well
 - **Regulatory Convergence Mapping:** The classification matrix made the overlapping requirements of NIS2, DORA, and GDPR very clear. It is the most valuable document for a SOC manager facing a real incident.
 - **Practical Templates:** The ANSSI, ACPR, and CNIL report templates are ready to use. They bridge the gap between technical detection and legal reporting.
-- **Automation:** The SOAR playbook demonstrates how to reduce the Mean Time to Respond (MTTR) by automatically blocking threats before a human analyst even opens the alert.
+- **Automation:** The SOAR YAML documents a proposed decision flow; it does not automatically block threats in this lab. Automated containment would require tested integrations, approval gates, monitoring and rollback controls. No MTTR reduction is claimed.
 
 ## What I Would Do Differently
 - **Testing the Flow:** I would run a tabletop exercise. I would present a simulated incident to the team and measure how long it takes them to classify it using the matrix and fill out the three reports.

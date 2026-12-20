@@ -5,7 +5,7 @@
 ## Ce qui a bien fonctionné
 - **Mapping de la Convergence Réglementaire :** La matrice de classification a rendu très claires les exigences qui se chevauchent de NIS2, DORA et du RGPD. C'est le document le plus précieux pour un responsable SOC confronté à un incident réel.
 - **Modèles Pratiques :** Les modèles de rapport ANSSI, ACPR et CNIL sont prêts à l'emploi. Ils comblent le fossé entre la détection technique et la déclaration légale.
-- **Automatisation :** Le playbook SOAR démontre comment réduire le Temps Moyen de Réponse (MTTR) en bloquant automatiquement les menaces avant même qu'un analyste humain n'ouvre l'alerte.
+- **Automatisation :** Le YAML SOAR décrit un flux décisionnel proposé ; il ne bloque pas automatiquement les menaces dans ce lab. Une mesure de confinement automatisée nécessiterait des intégrations testées, des étapes d'approbation, une supervision et des contrôles de retour arrière. Aucune réduction du MTTR n'est revendiquée.
 
 ## Ce que je ferais différemment
 - **Tester le Flux :** J'organiserais un exercice sur table. Je présenterais un incident simulé à l'équipe et mesurerais le temps qu'il faut pour le classer à l'aide de la matrice et remplir les trois rapports.
