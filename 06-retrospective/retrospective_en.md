@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **Regulatory Convergence Mapping:** The classification matrix made the overlapping requirements of NIS2, DORA, and GDPR very clear. It is the most valuable document for a SOC manager facing a real incident.
-- **Practical Templates:** The ANSSI, ACPR, and CNIL report templates are ready to use. They bridge the gap between technical detection and legal reporting.
+- **Practical templates:** The ANSSI, ACPR and CNIL-oriented templates provide structured starting points for translating technical findings into reporting inputs. They are not official forms or ready-to-submit filings; entity-specific legal and regulatory validation is required.
 - **Automation:** The SOAR YAML documents a proposed decision flow; it does not automatically block threats in this lab. Automated containment would require tested integrations, approval gates, monitoring and rollback controls. No MTTR reduction is claimed.
 
 ## What I Would Do Differently
