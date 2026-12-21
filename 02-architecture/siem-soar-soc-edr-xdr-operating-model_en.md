@@ -25,6 +25,8 @@
 - Medium: triage 4 h, containment target 24 h.
 - Shift handover: open incidents, pending approvals, anomalies, watchlist.
 
+The tier structure, RACI assignments and time targets above are illustrative operating-model examples, not universal staffing requirements or statutory deadlines. Validate them against service hours, alert volumes, business criticality, safety constraints, delegated authority and available responders before adopting them. Define an incident commander and an operational service owner for each response process.
+
 ## 4. SIEM architecture
 - Collection: endpoint agents, syslog, cloud audit logs, identity logs, network sensors, application logs.
 - Normalization: ECS or CEF field model, asset and identity enrichment.
