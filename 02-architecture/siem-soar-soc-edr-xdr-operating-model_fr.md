@@ -25,6 +25,8 @@
 - Moyen : triage 4 h, confinement cible 24 h.
 - Passation de quart : incidents ouverts, approbations en attente, anomalies, watchlist.
 
+La structure des niveaux, les attributions RACI et les objectifs de délai ci-dessus sont des exemples illustratifs de modèle opérationnel, et non des exigences universelles d'effectifs ni des délais réglementaires. Les valider au regard des horaires de service, volumes d'alertes, criticité métier, contraintes de sécurité, délégations et ressources de réponse disponibles avant adoption. Désigner un directeur d'incident et un responsable opérationnel pour chaque processus de réponse.
+
 ## 4. Architecture SIEM
 - Collecte : agents endpoint, syslog, logs cloud, identité, capteurs réseau, applications.
 - Normalisation : modèle ECS ou CEF, enrichissement actifs et identités.
