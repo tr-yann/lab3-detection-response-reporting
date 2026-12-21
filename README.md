@@ -129,3 +129,10 @@ Le pipeline CI valide la configuration Compose et la syntaxe des scripts de pré
 
 - [Incident governance (EN)](05-governance/incident-governance_en.md)
 - [Incident governance (FR)](05-governance/incident-governance_fr.md)
+
+
+## Scenario status / Statut du scénario
+
+This is a fictional training scenario. The organisation, incidents, telemetry, indicators and reporting examples are synthetic unless a specific source is cited. No production SOC deployment, regulatory filing or measured incident outcome is claimed.
+
+Il s’agit d’un scénario pédagogique fictif. L’organisation, les incidents, la télémétrie, les indicateurs et les exemples de déclaration sont synthétiques, sauf source expressément citée. Aucun déploiement SOC en production, aucune déclaration réglementaire réelle ni aucun résultat d’incident mesuré ne sont revendiqués.
