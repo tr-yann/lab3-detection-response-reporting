@@ -121,6 +121,13 @@ Le pipeline CI valide la configuration Compose et la syntaxe des scripts de pré
 **Additional artifacts:** SIEM/SOAR/SOC/EDR/XDR operating model under 02-architecture and detection engineering lifecycle under 04-operations.
 **Artefacts additionnels :** modèle opérationnel SIEM/SOAR/SOC/EDR/XDR dans 02-architecture et cycle de vie de l'ingénierie de détection dans 04-operations.
 
+## Detection rule assurance and response safety / Assurance des règles et sécurité de la réponse
+
+- [Detection rule and response assurance (EN/FR)](04-operations/detection-rule-and-response-assurance_en_fr.md)
+- [Static Wazuh rule validator](03-implementation/detection_rule_assurance.py)
+- [Automated rule assurance tests](tests/test_detection_rule_assurance.py)
+- The illustrative brute-force playbook requires public-IP validation, allowlist checks, successful reputation lookup, analyst approval, time-limited containment and automatic rollback.
+
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
