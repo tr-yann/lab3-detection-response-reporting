@@ -1,33 +1,86 @@
-name: Automated Brute Force Response
-description: Playbook to automatically block IPs that trigger an SSH brute force alert.
+name: Analyst-approved temporary containment for SSH brute-force alerts
+description: Reference SOAR workflow. Containment is fail-closed and requires validation and human approval.
 trigger:
   rule_id: 100001
   severity: high
+preconditions:
+  source_ip_must_be_public: true
+  allowlist_check_required: true
+  reputation_lookup_required: true
+  human_approval_required: true
+  maximum_block_duration_seconds: 3600
 steps:
   - name: Extract Source IP
     action: parse_alert
     output: src_ip
-    
+
+  - name: Validate Public Routable Address
+    action: validate_ip
+    input: "{{ src_ip }}"
+    reject_private_reserved_loopback_multicast: true
+    on_failure: stop
+
+  - name: Check Protected Allowlist
+    action: check_network_allowlist
+    input: "{{ src_ip }}"
+    on_match: stop
+    on_error: stop
+
   - name: Check IP Reputation
     action: virustotal_lookup
     input: "{{ src_ip }}"
-    continue_on_fail: true
-    
-  - name: Block IP at Firewall
+    continue_on_fail: false
+    minimum_reputation_threshold: high
+    on_error: stop
+
+  - name: Request Analyst Approval
+    action: require_human_approval
+    input: "{{ src_ip }}"
+    approval_context:
+      alert_rule_id: 100001
+      source_event_reference_required: true
+      analyst_identity_required: true
+      approval_expiry_seconds: 900
+    on_rejection: stop
+    on_timeout: stop
+
+  - name: Apply Temporary Firewall Block
     action: firewall_block
     input: "{{ src_ip }}"
-    description: "Drop all traffic from the malicious IP"
-    
+    duration_seconds: 3600
+    change_reference_required: true
+    on_failure: stop
+
+  - name: Schedule Automatic Unblock
+    action: schedule_firewall_unblock
+    input: "{{ src_ip }}"
+    delay_seconds: 3600
+    mandatory: true
+
   - name: Notify SOC Team
     action: slack_notify
-    input: "Brute force blocked from {{ src_ip }}. Rule 100001 triggered."
-    
+    input: "Analyst-approved temporary block for {{ src_ip }}. Rule 100001 triggered."
+
   - name: Create Incident Ticket
     action: jira_create
     input:
-      summary: "Brute Force Incident - {{ src_ip }}"
+      summary: "SSH Brute Force Alert - {{ src_ip }}"
       priority: high
-      
-  - name: Log to Incident Register
+      source_event_reference: "{{ alert_id }}"
+      approval_reference: "{{ approval_id }}"
+
+  - name: Record Decision and Audit Evidence
     action: append_yaml
-    input: "incidents/{{ date }}.yaml"
+    input:
+      path: "incidents/{{ date }}.yaml"
+      fields:
+        - alert_id
+        - rule_id
+        - source_ip
+        - reputation_result
+        - allowlist_result
+        - analyst_identity
+        - approval_id
+        - firewall_change_reference
+        - block_expiry
+        - rollback_result
