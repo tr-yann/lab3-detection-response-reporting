@@ -63,7 +63,7 @@ The supplier notification workflow and incident timeline record are available in
 
 ## Additional language resource / Ressource linguistique complémentaire
 
-- [Wazuh deployment guide (EN)]([English](03-implementation/DEPLOYMENT.en.md) | [Français](03-implementation/DEPLOYMENT.fr.md))
+- [Wazuh deployment guide (EN)](03-implementation/DEPLOYMENT.en.md)
 - [Guide de déploiement Wazuh (FR)](03-implementation/DEPLOYMENT.fr.md)
 
 
