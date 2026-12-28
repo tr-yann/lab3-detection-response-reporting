@@ -26,7 +26,7 @@ if ! command -v sha256sum >/dev/null 2>&1; then
 fi
 
 curl -fsS -o wazuh-certs-tool.sh.tmp https://packages.wazuh.com/production/5.x/installation-assistant/wazuh-certs-tool-5.0.0.sh
-if ! printf '%s  %s\\n' "$EXPECTED_WAZUH_CERTS_TOOL_SHA256" "wazuh-certs-tool.sh.tmp" | sha256sum --check --status; then
+if ! printf '%s  %s\n' "$EXPECTED_WAZUH_CERTS_TOOL_SHA256" "wazuh-certs-tool.sh.tmp" | sha256sum --check --status; then
   rm -f wazuh-certs-tool.sh.tmp
   echo "Wazuh certificate utility checksum verification failed; refusing to execute it." >&2
   exit 1
