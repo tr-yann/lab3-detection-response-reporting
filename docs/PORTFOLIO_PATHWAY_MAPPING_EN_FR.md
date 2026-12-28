@@ -1,4 +1,4 @@
-# lab3-detection-response-reporting — Dual-door pathway application / Application aux parcours des deux portes
+# lab3-detection-response-reporting - Dual-door pathway application / Application aux parcours des deux portes
 
 **Professional identity / Identité professionnelle:** A primary; B supporting.
 
