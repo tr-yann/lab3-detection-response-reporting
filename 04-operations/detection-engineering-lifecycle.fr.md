@@ -1,4 +1,4 @@
-﻿[Read in English](detection-engineering-lifecycle_en.md) | Version Française
+[Read in English](detection-engineering-lifecycle.en.md) | Version Française
 
 # Cycle de Vie de l'Ingénierie de Détection
 

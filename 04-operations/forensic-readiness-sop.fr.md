@@ -1,4 +1,4 @@
-﻿[Read in English](forensic-readiness-sop_en.md) | Version Française
+[Read in English](forensic-readiness-sop.en.md) | Version Française
 
 # Procédure opérationnelle de préparation forensique numérique
 

@@ -1,4 +1,4 @@
-﻿[Read in English](siem-soar-soc-edr-xdr-operating-model_en.md) | Version Française
+[Read in English](siem-soar-soc-edr-xdr-operating-model.en.md) | Version Française
 
 # Modèle Opérationnel SIEM, SOAR, SOC, EDR et XDR
 

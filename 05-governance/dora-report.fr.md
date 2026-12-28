@@ -1,4 +1,4 @@
-[Read in English](dora-report_en.md) | Version Française
+[Read in English](dora-report.en.md) | Version Française
 
 # Modèle de déclaration d'un incident majeur lié aux TIC au titre de DORA
 

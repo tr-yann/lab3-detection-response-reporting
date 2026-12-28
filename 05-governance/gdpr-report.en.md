@@ -1,4 +1,4 @@
-[Lire en Français](gdpr-report_fr.md) | English Version
+[Lire en Français](gdpr-report.fr.md) | English Version
 
 # GDPR Personal Data Breach Notification Template
 

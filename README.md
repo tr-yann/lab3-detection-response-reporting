@@ -1,4 +1,4 @@
-﻿# Lab 3: Detection, Response and Three Regulatory Incident Reporting
+# Lab 3: Detection, Response and Three Regulatory Incident Reporting
 
 [English](#english-version) | [Français](#french-version)
 
@@ -32,7 +32,7 @@ The CI pipeline validates Compose configuration and setup-script syntax; it does
 
 ## SOAR playbook execution boundary / Limites d'exécution des playbooks SOAR
 
-- [SOAR playbook execution boundary (EN/FR)](docs/SOAR_PLAYBOOK_EXECUTION_BOUNDARY_EN_FR.md)
+- [SOAR playbook execution boundary (EN/FR)](docs/SOAR_PLAYBOOK_EXECUTION_BOUNDARY.en-fr.md)
 
 ## Repository Structure
 - `01-context/`: Business problem and scope.
@@ -43,28 +43,28 @@ The CI pipeline validates Compose configuration and setup-script syntax; it does
 
 ## Major-incident governance and evidence retention / Gouvernance des incidents majeurs et conservation des preuves
 
-- [Major-incident governance, decision log and evidence-retention playbook (EN/FR)](04-operations/major-incident-governance-evidence-retention_en-fr.md)
+- [Major-incident governance, decision log and evidence-retention playbook (EN/FR)](04-operations/major-incident-governance-evidence-retention.en-fr.md)
 
 ## Supplier incidents and regulatory clock evidence
 
 The supplier notification workflow and incident timeline record are available in English and French:
 
-- [Supplier incident notification workflow (EN)](04-operations/supplier-incident-notification_en.md)
-- [Processus de notification des incidents fournisseurs (FR)](04-operations/supplier-incident-notification_fr.md)
-- [Incident timeline and regulatory clock record (EN)](04-operations/incident-timeline-record_en.md)
-- [Registre chronologique des incidents (FR)](04-operations/incident-timeline-record_fr.md)
-- [NIS2, DORA and GDPR reporting matrix (EN)](04-operations/nis2-dora-gdpr-reporting-matrix_en.md)
-- [Matrice de déclaration NIS2, DORA et RGPD (FR)](04-operations/nis2-dora-gdpr-reporting-matrix_fr.md)
+- [Supplier incident notification workflow (EN)](04-operations/supplier-incident-notification.en.md)
+- [Processus de notification des incidents fournisseurs (FR)](04-operations/supplier-incident-notification.fr.md)
+- [Incident timeline and regulatory clock record (EN)](04-operations/incident-timeline-record.en.md)
+- [Registre chronologique des incidents (FR)](04-operations/incident-timeline-record.fr.md)
+- [NIS2, DORA and GDPR reporting matrix (EN)](04-operations/nis2-dora-gdpr-reporting-matrix.en.md)
+- [Matrice de déclaration NIS2, DORA et RGPD (FR)](04-operations/nis2-dora-gdpr-reporting-matrix.fr.md)
 
 
 ## Phishing threat detection / Détection des menaces d'hameçonnage
 
-- [Phishing-tool threat modelling and defensive validation (EN/FR)](docs/PHISHING_TOOL_DEFENSIVE_VALIDATION_EN_FR.md)
+- [Phishing-tool threat modelling and defensive validation (EN/FR)](docs/PHISHING_TOOL_DEFENSIVE_VALIDATION.en-fr.md)
 
 ## Additional language resource / Ressource linguistique complémentaire
 
 - [Wazuh deployment guide (EN)](03-implementation/DEPLOYMENT.md)
-- [Guide de déploiement Wazuh (FR)](03-implementation/DEPLOYMENT_fr.md)
+- [Guide de déploiement Wazuh (FR)](03-implementation/DEPLOYMENT.fr.md)
 
 
 ---
@@ -90,7 +90,7 @@ Une entité financière réglementée a besoin d'une capacité de détection et 
 
 ## Exécuter le lab Wazuh 5.0.0 local
 
-Le déploiement est limité à la machine locale et utilise des certificats générés ainsi que des identifiants uniques pour chaque composant. Suivre 03-implementation/DEPLOYMENT_fr.md, puis exécuter :
+Le déploiement est limité à la machine locale et utilise des certificats générés ainsi que des identifiants uniques pour chaque composant. Suivre 03-implementation/DEPLOYMENT.fr.md, puis exécuter :
 
 ```bash
 cd 03-implementation
@@ -123,19 +123,19 @@ Le pipeline CI valide la configuration Compose et la syntaxe des scripts de pré
 
 ## Detection rule assurance and response safety / Assurance des règles et sécurité de la réponse
 
-- [Detection rule and response assurance (EN/FR)](04-operations/detection-rule-and-response-assurance_en_fr.md)
+- [Detection rule and response assurance (EN/FR)](04-operations/detection-rule-and-response-assurance.en-fr.md)
 - [Static Wazuh rule validator](03-implementation/detection_rule_assurance.py)
 - [Automated rule assurance tests](tests/test_detection_rule_assurance.py)
 - The illustrative brute-force playbook requires public-IP validation, allowlist checks, successful reputation lookup, analyst approval, time-limited containment and automatic rollback.
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 ## Governance and leadership resources
 
-- [Incident governance (EN)](05-governance/incident-governance_en.md)
-- [Incident governance (FR)](05-governance/incident-governance_fr.md)
+- [Incident governance (EN)](05-governance/incident-governance.en.md)
+- [Incident governance (FR)](05-governance/incident-governance.fr.md)
 
 
 ## Scenario status / Statut du scénario

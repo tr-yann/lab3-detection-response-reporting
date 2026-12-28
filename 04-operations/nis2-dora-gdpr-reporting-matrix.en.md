@@ -1,4 +1,4 @@
-[Lire en Français](nis2-dora-gdpr-reporting-matrix_fr.md) | English Version
+[Lire en Français](nis2-dora-gdpr-reporting-matrix.fr.md) | English Version
 
 # NIS2, DORA and GDPR Incident Reporting Matrix
 

@@ -1,4 +1,4 @@
-﻿[Lire en Français](detection-engineering-lifecycle_fr.md) | English Version
+[Lire en Français](detection-engineering-lifecycle.fr.md) | English Version
 
 # Detection Engineering Lifecycle
 

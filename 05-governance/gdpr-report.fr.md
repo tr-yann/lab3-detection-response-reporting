@@ -1,4 +1,4 @@
-[Read in English](gdpr-report_en.md) | Version Française
+[Read in English](gdpr-report.en.md) | Version Française
 
 # Modèle de notification d'une violation de données personnelles au titre du RGPD
 

@@ -1,4 +1,4 @@
-﻿[Lire en Français](forensic-readiness-sop_fr.md) | English Version
+[Lire en Français](forensic-readiness-sop.fr.md) | English Version
 
 # Digital Forensics Readiness SOP
 

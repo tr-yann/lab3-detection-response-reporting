@@ -1,4 +1,4 @@
-[Lire en Français](dora-report_fr.md) | English Version
+[Lire en Français](dora-report.fr.md) | English Version
 
 # DORA Major ICT-Related Incident Reporting Template
 

@@ -1,4 +1,4 @@
-[Read in English](nis2-report_en.md) | Version Française
+[Read in English](nis2-report.en.md) | Version Française
 
 # Modèle de déclaration d'incident NIS2
 
