@@ -20,6 +20,7 @@
     <decoded_as>json</decoded_as>
     <field name="event_type">impossible_travel</field>
     <description>Impossible Travel Detected: Rapid login from distant locations</description>
+    <group>authentication_anomaly,</group>
     <mitre>
       <id>T1078</id>
     </mitre>
@@ -32,6 +33,7 @@
     <decoded_as>json</decoded_as>
     <field name="file_hash">known_malicious</field>
     <description>Known Malicious File Hash Detected</description>
+    <group>malware_detection,</group>
     <mitre>
       <id>T1204</id>
     </mitre>
