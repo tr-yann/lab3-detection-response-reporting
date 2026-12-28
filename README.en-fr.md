@@ -10,7 +10,7 @@ English Version (Scroll down for French Version)
 A regulated financial entity needs a detection and response capability that satisfies three incident reporting regimes simultaneously. A single event may fall under several regimes, but each has its own scope, trigger, classification and timetable. For significant incidents, NIS2 includes an early warning within 24 hours and a subsequent notification; DORA applies its own major-ICT-incident classification and reporting framework; GDPR Article 33 requires notification to the supervisory authority within 72 hours where feasible when the breach is likely to result in a risk to individuals. Applicability and deadlines must be assessed separately for each entity and event.
 
 ## Key Features
-- **Detection Pipeline:** A local Wazuh 5.0.0 SIEM stack, pinned to the official single-node Docker deployment, with local-only service ports and generated component credentials. Setup and runtime limitations are documented in 03-implementation/DEPLOYMENT.md.
+- **Detection Pipeline:** A local Wazuh 5.0.0 SIEM stack, pinned to the official single-node Docker deployment, with local-only service ports and generated component credentials. Setup and runtime limitations are documented in [English](03-implementation/DEPLOYMENT.en.md) | [Français](03-implementation/DEPLOYMENT.fr.md).
 - **SOAR Response Design:** A reference playbook describing brute-force triage, containment and notification actions. Execution requires platform-specific adapters, authorization controls and validation; the repository does not claim a live firewall, Slack or Jira integration.
 - **Regulatory Convergence:** A classification matrix that determines if an incident is significant under NIS2, major under DORA, or a breach under GDPR.
 - **Reporting Templates:** Training templates for regulatory reporting. They require legal, compliance and supervisory-authority validation before any real submission; they are not official forms.
@@ -19,7 +19,7 @@ A regulated financial entity needs a detection and response capability that sati
 
 ## Run the local Wazuh 5.0.0 lab
 
-The deployment is local-only and uses generated certificates and unique component credentials. Follow 03-implementation/DEPLOYMENT.md, then run:
+The deployment is local-only and uses generated certificates and unique component credentials. Follow [English](03-implementation/DEPLOYMENT.en.md) | [Français](03-implementation/DEPLOYMENT.fr.md), then run:
 
 ```bash
 cd 03-implementation
@@ -63,7 +63,7 @@ The supplier notification workflow and incident timeline record are available in
 
 ## Additional language resource / Ressource linguistique complémentaire
 
-- [Wazuh deployment guide (EN)](03-implementation/DEPLOYMENT.md)
+- [Wazuh deployment guide (EN)]([English](03-implementation/DEPLOYMENT.en.md) | [Français](03-implementation/DEPLOYMENT.fr.md))
 - [Guide de déploiement Wazuh (FR)](03-implementation/DEPLOYMENT.fr.md)
 
 
