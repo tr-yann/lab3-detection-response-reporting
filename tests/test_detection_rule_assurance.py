@@ -2,6 +2,7 @@ from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 
 import pytest
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_PATH = ROOT / "03-implementation" / "detection_rule_assurance.py"
@@ -69,3 +70,21 @@ def test_malformed_xml_and_invalid_custom_rule_range_are_rejected(tmp_path):
     )
     with pytest.raises(ValueError, match="100000-199999"):
         MODULE.validate_detection_rules(str(invalid_id))
+
+
+def test_brute_force_response_requires_fail_closed_validation_approval_and_rollback():
+    playbook_path = ROOT / "03-implementation" / "brute-force-playbook.yaml"
+    playbook = yaml.safe_load(playbook_path.read_text(encoding="utf-8"))
+    actions = [step["action"] for step in playbook["steps"]]
+    assert actions.index("validate_ip") < actions.index("check_network_allowlist")
+    assert actions.index("check_network_allowlist") < actions.index("virustotal_lookup")
+    assert actions.index("virustotal_lookup") < actions.index("require_human_approval")
+    assert actions.index("require_human_approval") < actions.index("firewall_block")
+    reputation = next(step for step in playbook["steps"] if step["action"] == "virustotal_lookup")
+    assert reputation["continue_on_fail"] is False
+    approval = next(step for step in playbook["steps"] if step["action"] == "require_human_approval")
+    assert approval["approval_context"]["source_event_reference_required"] is True
+    block = next(step for step in playbook["steps"] if step["action"] == "firewall_block")
+    rollback = next(step for step in playbook["steps"] if step["action"] == "schedule_firewall_unblock")
+    assert block["duration_seconds"] == 3600
+    assert rollback["delay_seconds"] == block["duration_seconds"]
