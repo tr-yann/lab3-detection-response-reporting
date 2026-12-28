@@ -39,7 +39,7 @@ def test_wazuh_setup_assets_and_generated_secret_controls_exist():
         IMPLEMENTATION / "tools/utils/deployment/certificates-conf.sh",
         IMPLEMENTATION / "tools/utils/deployment/credentials-conf.sh",
         IMPLEMENTATION / "build-docker-images/shared/password-policy.sh",
-        IMPLEMENTATION / "DEPLOYMENT.md",
+        IMPLEMENTATION / "DEPLOYMENT.en.md",
     ]
     assert all(path.is_file() for path in required)
 
